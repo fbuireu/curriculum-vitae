@@ -1341,6 +1341,28 @@
         ]
       },
       {
+        "studyType": "certification",
+        "degreeAchieved": true,
+        "name": "AWS Certified Solutions Architect – Associate",
+        "startDate": "2026-12-19",
+        "institution": {
+          "name": "Amazon Web Services (AWS)",
+          "description": "AWS certification (exam SAA-C03) on designing secure, resilient, high-performing and cost-optimised architectures on AWS. Valid until December 2029.",
+          "URL": "https://www.credly.com/badges/307aa0c7-663d-435f-afe9-e03c30394943",
+          "image": {
+            "link": "https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png",
+            "alt": "AWS Certified Solutions Architect – Associate badge"
+          }
+        },
+        "finishDate": "2026-12-19",
+        "linkedCompetences": [
+          {
+            "name": "AWS",
+            "type": "technology"
+          }
+        ]
+      },
+      {
         "studyType": "officialDegree",
         "degreeAchieved": true,
         "name": "BSc in Geology",
