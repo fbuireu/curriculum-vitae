@@ -11,8 +11,8 @@
       "title": "Senior Software Engineer | Full-Stack & Software Architecture | Distributed Systems & Data Architecture | TypeScript, React, Next.js, Go, AWS | Mentor",
       "description": "I lead the architecture of Gartner Peer Community: a Next.js frontend, Go services, and the AWS and Elasticsearch pipelines behind them. With over ten years in software engineering, my work today is full-stack in the literal sense, from architecture and data modelling and indexing decisions to the pages users interact with.\n\nI lead a team of three engineers and drive company-wide migrations from legacy platforms to modern, event-driven systems, working with stakeholders from Directors and Architects to VPs and GVPs. I have taken internal products from MVP to adoption by teams worldwide, and more recently I have been building AI agent skills and harnesses that automate recurring engineering work, such as vulnerability-driven dependency upgrades.\n\nAlongside engineering, I mentor. I have run more than 200 1:1 sessions with over 60 engineers on MentorCruise and Codementor, both rated 5.0. Much of that work is career development: preparing for interviews, changing jobs, and making the step from mid-level to senior and beyond. I also conduct technical interviews at Gartner, which has led directly to new hires.\n\nI came to software from geophysics. My Master's thesis modelled subsurface structures from geophysical measurements, and that training still shapes how I work: understand the system from the available evidence, then build on solid ground.\n\nOutside work, I play guitar, play football and train for marathons.",
       "avatar": {
-        "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/09/20/70c8f049-5037-42ab-8561-37dedefbde09_img-20251125-wa0006.jpg",
-        "alt": "IMG-20251125-WA0006.jpg"
+        "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/21/20f7f043-99dc-4b39-a9de-a68a2e81f5b6_img-20250904-wa00273.jpg",
+        "alt": "IMG-20250904-WA0027~3.jpg"
       },
       "location": {
         "notes": "Autocompleted using Google Maps API (id: ChIJ5TCOcRaYpBIRCmZHTz37sEQ)",
@@ -309,45 +309,6 @@
       },
       {
         "organization": {
-          "name": "Codementor",
-          "image": {
-            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/09/20/d668d3d7-8cc3-417b-a9c8-32b0c58fc793_codementor.jpg",
-            "alt": "codementor.jpg"
-          },
-          "URL": "https://www.codementor.io/"
-        },
-        "roles": [
-          {
-            "name": "Mentor",
-            "startDate": "2020-11-01",
-            "challenges": [
-              {
-                "description": "On-demand 1:1 sessions: career development, interview preparation, code review and architecture advice for developers at every level.\n\n50+ mentees · 80+ sessions · 5.0 rating"
-              }
-            ],
-            "competences": [
-              {
-                "name": "Gatsby",
-                "type": "technology"
-              },
-              {
-                "name": "JavaScript",
-                "type": "technology"
-              },
-              {
-                "name": "React",
-                "type": "technology"
-              },
-              {
-                "name": "TypeScript",
-                "type": "technology"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "organization": {
           "name": "Leadtech Innovation",
           "image": {
             "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/22/07/12/bd7bf6e9-7c87-4ae7-9666-9cad9350cd3e_1625215584238.jpg",
@@ -404,6 +365,45 @@
               },
               {
                 "name": "Swift",
+                "type": "technology"
+              },
+              {
+                "name": "TypeScript",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "Codementor",
+          "image": {
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/09/20/d668d3d7-8cc3-417b-a9c8-32b0c58fc793_codementor.jpg",
+            "alt": "codementor.jpg"
+          },
+          "URL": "https://www.codementor.io/"
+        },
+        "roles": [
+          {
+            "name": "Mentor",
+            "startDate": "2020-11-01",
+            "challenges": [
+              {
+                "description": "On-demand 1:1 sessions: career development, interview preparation, code review and architecture advice for developers at every level.\n\n50+ mentees · 80+ sessions · 5.0 rating"
+              }
+            ],
+            "competences": [
+              {
+                "name": "Gatsby",
+                "type": "technology"
+              },
+              {
+                "name": "JavaScript",
+                "type": "technology"
+              },
+              {
+                "name": "React",
                 "type": "technology"
               },
               {
@@ -1184,6 +1184,12 @@
       },
       {
         "skill": {
+          "name": "Github Actions",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "Go",
           "type": "technology"
         }
@@ -1294,6 +1300,24 @@
     "studies": [
       {
         "studyType": "certification",
+        "degreeAchieved": true,
+        "name": "AWS Certified Solutions Architect – Associate",
+        "startDate": "2026-12-19",
+        "institution": {
+          "name": "Amazon Web Services (AWS)",
+          "description": "AWS certification (exam SAA-C03) on designing secure, resilient, high-performing and cost-optimised architectures on AWS. Valid until December 2029.",
+          "URL": "https://www.credly.com/badges/307aa0c7-663d-435f-afe9-e03c30394943"
+        },
+        "finishDate": "2026-12-19",
+        "linkedCompetences": [
+          {
+            "name": "AWS",
+            "type": "technology"
+          }
+        ]
+      },
+      {
+        "studyType": "certification",
         "degreeAchieved": false,
         "name": "Advanced: AI Development Techniques and Augmented Development",
         "startDate": "2026-07-01",
@@ -1336,28 +1360,6 @@
           },
           {
             "name": "TypeScript",
-            "type": "technology"
-          }
-        ]
-      },
-      {
-        "studyType": "certification",
-        "degreeAchieved": true,
-        "name": "AWS Certified Solutions Architect – Associate",
-        "startDate": "2026-12-19",
-        "institution": {
-          "name": "Amazon Web Services (AWS)",
-          "description": "AWS certification (exam SAA-C03) on designing secure, resilient, high-performing and cost-optimised architectures on AWS. Valid until December 2029.",
-          "URL": "https://www.credly.com/badges/307aa0c7-663d-435f-afe9-e03c30394943",
-          "image": {
-            "link": "https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png",
-            "alt": "AWS Certified Solutions Architect – Associate badge"
-          }
-        },
-        "finishDate": "2026-12-19",
-        "linkedCompetences": [
-          {
-            "name": "AWS",
             "type": "technology"
           }
         ]
@@ -1550,26 +1552,6 @@
             "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/09/20/61f96de3-0181-4b67-962a-2b0a84109f42_proton.jpg",
             "alt": "proton.jpg"
           }
-        }
-      }
-    ],
-    "softSkills": [
-      {
-        "skill": {
-          "name": "Adaptability to change",
-          "type": "practice"
-        }
-      },
-      {
-        "skill": {
-          "name": "Capacity for abstract thinking",
-          "type": "practice"
-        }
-      },
-      {
-        "skill": {
-          "name": "Good verbal communication",
-          "type": "practice"
         }
       }
     ]

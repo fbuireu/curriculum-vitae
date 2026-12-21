@@ -3,14 +3,11 @@
 # Ferran Buireu's CV
 
 This repository contains **my professional data**, stored as a [MAC](/CV/MAC.json) (or Manfred Awesomic CV), an open-source, interchangeable, machine-readable format. It's also synchronized with [my profile in Manfred](https://getmanfred.com/profile/ferran-buireu).
-
-> The Manfred connector rewrites this whole README each time it syncs, not only the *CV Last Sync* badge: the sync of 2026-09-20 put back the template text that had been edited out of it. An edit here lasts until the next sync.
-
 <br/>
 <br/>
 
 <div align='center'>
-  <img src='https://img.shields.io/static/v1?label=CV%20Last%20Sync&message=2026-09-20 07:02 UTC&color=brightgreen&style=for-the-badge'>
+  <img src='https://img.shields.io/static/v1?label=CV%20Last%20Sync&message=2026-12-21 07:22 UTC&color=brightgreen&style=for-the-badge'>
   <a href='https://github.com/getmanfred/mac'>
     <img src='https://img.shields.io/static/v1?label=MAC%20Version&message=0.5&color=brightgreen&style=for-the-badge'>
   </a>
@@ -30,20 +27,21 @@ This repository contains **my professional data**, stored as a [MAC](/CV/MAC.jso
 
 ## 📁 Folder Structure
 
-The structure of this repo is pretty simple. You have all metadata and config files on the base directory. There, you will find more files and folders, but just two are directly related and relevant to my MAC, `/CV` and `/assets`:
+The structure of this repo is pretty simple. You have all metadata and config files on the base directory. There, you will find more files and folders, but just two are directly related and relevant to my MAC, `/cv` and `/assets`:
 
     .
     │
     ├── CV
-    │    └── MAC.json
+    │    ├── MAC[_instance1][_language1].json
+    │    ├── ...
+    │    └── MAC[_instanceN][_languageN].json
     │
     ├── assets
-    │    └── cv_icon.png
     │
     └── ...
 
-- [/CV](/CV), which holds my CV, [`MAC.json`](/CV/MAC.json), in English.
-- [/assets](/assets), which holds `cv_icon.png`, the icon at the top of this README.
+- [/cv](/cv), where you can find multiple versions of my CV (eg. `MAC.json` or `MAC_dev_ES.json`).
+- [/assets](/assets), where I store assets related with my CVs (eg. pictures, certifications, etc.).
 
 ## 🔗 How can you sync your Manfred profile with your own repo
 
@@ -66,7 +64,7 @@ Just navigate to [your profile](https://getmanfred.com/profile) and update whate
 
 ## :octocat: How can you update your CV in GitHub
 
-Just edit your MAC in the `/CV` folder in the repository page or directly in your machine, commit and push the changes. [Your profile in Manfred](https://getmanfred.com/profile) will be updated too. **If you have configured Manfred to synchronize your data in other platforms, they will be updated too!**
+Just edit your MAC in the `/CV` folder in the repository page or directly in your machine, commit and push the changes. [Your profile in Manfred](<(https://getmanfred.com/profile)>) will be updated too. **If you have configured Manfred to synchronize your data in other platforms, they will be updated too!**
 
 ## 🪠 Contact and Troubleshooting
 
@@ -78,6 +76,6 @@ You can find the full MAC definition available [here](https://github.com/getmanf
 
 ## ⚖️ License
 
-The CVs included in this repository contain my personal and professional data, and they can't be automatically processed without my explicit permission according to the [GDPR](https://gdpr-info.eu/) (General Data Protection Regulation). All rights are reserved; see [LICENSE](/LICENSE).
+The CVs included in this repository contain my personal and professional data, and they can't be automatically processed without my explicit permission according to the [GDPR](https://gdpr-info.eu/) (General Data Protection Regulation).
 
 The [MAC format](https://github.com/getmanfred/mac) is free and open-source software licensed and distributed under the [Creative Commons Attribution Share Alike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0 International).
